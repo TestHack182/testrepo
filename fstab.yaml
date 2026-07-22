@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p75304-e1709287.adobeaemcloud.com/bin/franklin.delivery/TestHack182/adobe-test-boilerplate/main"
+    type: "markup"
+    suffix: ".html"
